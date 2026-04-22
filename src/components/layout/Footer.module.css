@@ -1,0 +1,91 @@
+.footer {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 5rem;
+  margin-top: 5rem;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .footerGrid {
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 2rem;
+  }
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.logo span {
+  color: var(--accent-primary);
+}
+
+.mission {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  max-width: 300px;
+}
+
+.navCol h3, .contactCol h3 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.navCol ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.navCol a {
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+  font-size: 0.95rem;
+}
+
+.navCol a:hover {
+  color: var(--accent-primary);
+}
+
+.contactCol p {
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.cookieNotice {
+  margin-top: 2rem;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1rem;
+}
+
+.microCopy {
+  font-size: 0.8rem !important;
+  opacity: 0.7;
+}
+
+.bottomBar {
+  border-top: 1px solid var(--border-subtle);
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.bottomBar p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
