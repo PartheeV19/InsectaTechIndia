@@ -1,54 +1,54 @@
 /* theme.css */
 :root {
-  /* Organic Earthy Colors - LIGHT THEME (Vibrant Sage) */
-  --bg-primary: #D4E0D2;
-  --bg-secondary: #C2D1BF;
-  --bg-elevated: #E5EDE4;
-  
-  --text-primary: #1C261B;
-  --text-secondary: #3D4D3A;
-  
-  --accent-primary: #386611; /* Strong forest/moss green */
-  --accent-primary-hover: #264A0B;
-  --accent-harvest: #996B00;
-  
-  --border-subtle: rgba(28, 38, 27, 0.15); 
-  --glass-bg: rgba(229, 237, 228, 0.8);
-  --glass-border: rgba(28, 38, 27, 0.1);
-  
-  /* Premium Light Mode Shadows */
-  --shadow-soft: 0 4px 20px rgba(28, 38, 27, 0.08);
-  --shadow-hover: 0 10px 40px rgba(28, 38, 27, 0.15);
+  --bg-primary: #f5f3ee;
+  --bg-secondary: #edf3ee;
+  --bg-elevated: #ffffff;
+  --bg-soft: rgba(22, 70, 45, 0.05);
 
-  /* Typography */
+  --text-primary: #0f1d17;
+  --text-secondary: #49665f;
+  --text-muted: rgba(15, 29, 23, 0.7);
+
+  --accent-primary: #1a5e3a;
+  --accent-primary-hover: #0f4a2e;
+  --accent-harvest: #d9af57;
+  --accent-forest: #dfeee2;
+
+  --border-subtle: rgba(15, 29, 23, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(15, 29, 23, 0.08);
+
+  --shadow-soft: 0 18px 36px rgba(13, 29, 22, 0.07);
+  --shadow-hover: 0 24px 52px rgba(13, 29, 22, 0.12);
+
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
 
-  /* Layout/Spacing */
-  --nav-height: 80px;
-  --max-width: 1400px;
-  --container-padding: 5vw;
+  --nav-height: 82px;
+  --max-width: 1200px;
+  --container-padding: clamp(1rem, 2vw, 2rem);
 
-  /* Transitions */
   --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-slow: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Optional dark theme switch */
 [data-theme='dark'] {
-  --bg-primary: #0F1210;
-  --bg-secondary: #171B18;
-  --bg-elevated: #1F2521;
-  
-  --text-primary: #f2f7f4;
-  --text-secondary: #a3b0a7;
-  
-  --accent-primary: #8DE02C;
-  --accent-hover: #7bca22;
-  --accent-harvest: #E6B325;
-  
-  --border-subtle: rgba(141, 224, 44, 0.15);
-  --glass-bg: rgba(23, 27, 24, 0.6);
-  --glass-border: rgba(141, 224, 44, 0.08);
+  --bg-primary: #f5f3ee;
+  --bg-secondary: #eef4ee;
+  --bg-elevated: #ffffff;
+  --bg-soft: rgba(22, 70, 45, 0.05);
+
+  --text-primary: #0b1d16;
+  --text-secondary: #446157;
+  --text-muted: rgba(11, 29, 22, 0.7);
+
+  --accent-primary: #1a5e3a;
+  --accent-primary-hover: #0f4b2e;
+  --accent-harvest: #d9af57;
+  --accent-forest: #dfeee2;
+
+  --border-subtle: rgba(11, 29, 22, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(11, 29, 22, 0.08);
 }

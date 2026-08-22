@@ -1,8 +1,8 @@
 .footer {
-  background-color: var(--bg-secondary);
+  background: linear-gradient(180deg, rgba(9, 17, 15, 0.3), rgba(9, 17, 15, 0.75));
   border-top: 1px solid var(--border-subtle);
   padding-top: 5rem;
-  margin-top: 5rem;
+  margin-top: 6rem;
 }
 
 .footerGrid {
@@ -20,36 +20,47 @@
 }
 
 .logo {
-  font-family: var(--font-heading);
-  font-size: 2rem;
-  font-weight: 700;
-  display: inline-block;
-  margin-bottom: 1rem;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 1.25rem;
 }
 
-.logo span {
-  color: var(--accent-primary);
+.logoImg {
+  height: 52px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 12px 30px rgba(0, 0, 0, 0.2));
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.logoImg:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
 }
 
 .mission {
   color: var(--text-secondary);
-  line-height: 1.6;
-  font-size: 0.95rem;
-  max-width: 300px;
+  line-height: 1.7;
+  font-size: 0.97rem;
+  max-width: 360px;
 }
 
 .navCol h3, .contactCol h3 {
-  font-family: var(--font-heading);
   color: var(--text-primary);
-  margin-bottom: 1.5rem;
-  font-size: 1.2rem;
+  margin-bottom: 1.4rem;
+  font-size: 1.15rem;
   font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .navCol ul {
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
 .navCol a {
@@ -64,7 +75,7 @@
 
 .contactCol p {
   color: var(--text-secondary);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.7rem;
   font-size: 0.95rem;
 }
 
@@ -81,11 +92,13 @@
 
 .bottomBar {
   border-top: 1px solid var(--border-subtle);
-  padding: 1.5rem 0;
+  padding: 1.4rem 0 2rem;
   text-align: center;
 }
 
 .bottomBar p {
-  color: var(--text-secondary);
-  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }

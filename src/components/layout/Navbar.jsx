@@ -17,23 +17,17 @@ const Navbar = () => {
     <header className={`${classes.header} ${scrolled ? classes.scrolled : ''}`}>
       <div className={`container ${classes.navContainer}`}>
         <Link to="/" className={classes.logo}>
-          Insecta<span>Tech</span>
+          <img
+            src="/assets/qt=q_95.webp"
+            alt="InsectaTech Logo"
+            className={classes.logoImg}
+          />
         </Link>
         
         <nav className={classes.desktopNav}>
           <Link to="/" className={classes.navLink}>Home</Link>
           <Link to="/about-us" className={classes.navLink}>About Us</Link>
-          <div className={classes.dropdown}>
-            <Link to="/products" className={classes.navLink}>Products</Link>
-            <div className={classes.dropdownMenu}>
-              <Link to="/products/live-larvae" className={classes.dropdownItem}>Live Larvae</Link>
-              <Link to="/products/dry-larvae" className={classes.dropdownItem}>Dry Larvae</Link>
-              <Link to="/products/protein-meal" className={classes.dropdownItem}>Protein Meal</Link>
-              <Link to="/products/bsfl-oil" className={classes.dropdownItem}>BSFL Oil</Link>
-              <Link to="/products/frass-fertilizer" className={classes.dropdownItem}>Frass Fertilizer</Link>
-              <Link to="/products/chitin" className={classes.dropdownItem}>Chitin</Link>
-            </div>
-          </div>
+          <Link to="/products" className={classes.navLink}>Products</Link>
           <Link to="/contact-us" className={classes.navLink}>Contact Us</Link>
         </nav>
 

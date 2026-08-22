@@ -1,8 +1,26 @@
 @import './styles/reset.css';
 @import './styles/theme.css';
 
-body {
+:root {
+  color: var(--text-primary);
   background-color: var(--bg-primary);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f5f3ee;
   color: var(--text-primary);
   font-family: var(--font-body);
   font-size: 16px;
@@ -10,14 +28,31 @@ body {
   transition: background-color var(--transition-normal), color var(--transition-normal);
 }
 
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ a {
+  color: inherit;
+  text-decoration: none;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 600;
-  line-height: 1.1;
-  margin-bottom: 0.5em;
+  line-height: 1.08;
+  margin: 0;
 }
 
-/* Lenis smooth scrolling requires html to not have smooth scroll natively if we want full custom behavior */
+p {
+  margin: 0;
+}
+
+::selection {
+  background: rgba(138, 223, 74, 0.28);
+}
+
 html.lenis {
   height: auto;
 }
@@ -38,12 +73,10 @@ html.lenis {
   pointer-events: none;
 }
 
-/* Utility Classes */
 .container {
-  width: 100%;
-  max-width: var(--max-width);
+  width: min(100%, var(--max-width));
   margin: 0 auto;
-  padding: 0 var(--container-padding);
+  padding-inline: var(--container-padding);
 }
 
 .glass-panel {
@@ -53,9 +86,8 @@ html.lenis {
   border: 1px solid var(--glass-border);
 }
 
-/* Custom Scrollbar for non-lenis areas if any */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 10px;
 }
 
 ::-webkit-scrollbar-track {
@@ -63,10 +95,10 @@ html.lenis {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--bg-elevated);
-  border-radius: 4px;
+  background: rgba(144, 214, 104, 0.45);
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--text-secondary);
+  background: rgba(144, 214, 104, 0.6);
 }

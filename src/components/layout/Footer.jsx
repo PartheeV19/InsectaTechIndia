@@ -8,38 +8,42 @@ const Footer = () => {
       <div className={`container ${classes.footerGrid}`}>
         <div className={classes.brandCol}>
           <Link to="/" className={classes.logo}>
-            Insecta<span>Tech</span>
+            <img
+              src="/assets/qt=q_95.webp"
+              alt="InsectaTech Logo"
+              className={classes.logoImg}
+            />
           </Link>
           <p className={classes.mission}>
-            Transforming organic waste into premium, eco-friendly insect-based proteins and setting the standard for environmental excellence.
+            Transforming organic waste into premium, eco-friendly insect-based proteins and resilient agri-inputs for a cleaner circular economy.
           </p>
         </div>
-        
+
         <div className={classes.navCol}>
           <h3>Products</h3>
           <ul>
-            <li><Link to="/live-larvae">Live Larvae</Link></li>
-            <li><Link to="/dry-larvae">Dry Larvae</Link></li>
-            <li><Link to="/protein-meal">Protein Meal</Link></li>
-            <li><Link to="/bsfl-oil">BSFL Oil</Link></li>
-            <li><Link to="/frass-fertilizer">Frass Fertilizer</Link></li>
-            <li><Link to="/chitin">Chitin</Link></li>
+            <li><Link to="/products">Overview</Link></li>
+            <li><Link to="/products">Live Larvae</Link></li>
+            <li><Link to="/products">Dry Larvae</Link></li>
+            <li><Link to="/products">Protein Meal</Link></li>
+            <li><Link to="/products">Frass Fertilizer</Link></li>
+            <li><Link to="/products">Chitin</Link></li>
           </ul>
         </div>
-        
+
         <div className={classes.contactCol}>
           <h3>Contact</h3>
-          <p>Email: filler@godaddy.com</p>
+          <p>Email: info@insectatechexports.com</p>
           <p>Phone: +91 73966 00114</p>
           <div className={classes.cookieNotice}>
             <p className={classes.microCopy}>This website uses cookies.</p>
           </div>
         </div>
       </div>
-      
+
       <div className={classes.bottomBar}>
         <div className="container">
-          <p>© 2025 InsectaTech Private Limited. - All Rights Reserved.</p>
+          <p>© 2025 InsectaTech Private Limited. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
