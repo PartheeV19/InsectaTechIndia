@@ -3,42 +3,36 @@ import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import classes from './Home.module.css';
 
-const metrics = [
-  { value: '10+', label: 'countries served' },
-  { value: '5', label: 'continents covered' },
-  { value: '6', label: 'industry sectors' },
-];
-
 const categoryBadges = [
-  'Agriculture',
-  'Animal Feed',
-  'Bio-Energy',
-  'Industrial Goods',
-  'Textiles',
-  'Healthcare',
+  'BSFL Protein',
+  'Animal Nutrition',
+  'Feed Ingredients',
   'Sustainability',
-  'Global Trade',
+  'Circular Manufacturing',
+  'Quality Control',
+  'Bio-Based Inputs',
+  'Research & Development',
 ];
 
 const valuePillars = [
   {
-    title: 'Reliable Sourcing',
-    text: 'Direct access to vetted Indian producers and suppliers with consistent quality control.'
+    title: 'Controlled BSFL Production',
+    text: 'Precision-driven insect rearing and processing for consistent quality, traceability, and performance in every batch.'
   },
   {
-    title: 'Regulatory Confidence',
-    text: 'IEC, FSSAI, and APEDA-backed compliance for smoother international trade flows.'
+    title: 'Protein Quality Standards',
+    text: 'Formulated to meet the nutritional and safety expectations of feed, pet, and agri-focused product applications.'
   },
   {
-    title: 'Logistics Readiness',
-    text: 'Export-focused coordination for timely shipment planning and dependable delivery.'
+    title: 'Sustainable Circular Manufacturing',
+    text: 'A disciplined bioconversion model that transforms organic inputs into high-value protein and soil-ready by-products.'
   }
 ];
 
 const trustStats = [
-  { value: '10+', label: 'Countries served' },
-  { value: '5', label: 'Continents reached' },
-  { value: '6', label: 'Core sectors covered' }
+  { value: 'BSFL', label: 'Core focus' },
+  { value: 'Feed', label: 'Grade nutrition' },
+  { value: 'Quality', label: 'Driven processing' }
 ];
 
 
@@ -56,21 +50,21 @@ const Home = () => {
     <div className={classes.homeWrapper} ref={container}>
       <section className={classes.hero}>
         <motion.div className={classes.heroBg} style={{ y: heroY }}>
-          <img src="/assets/bsf_macro.png" alt="InsectaTech export operations" className={classes.bgImg} />
+          <img src="/assets/bsf_macro.png" alt="BSFL protein manufacturing" className={classes.bgImg} />
           <div className={classes.bgOverlay}></div>
         </motion.div>
 
         <motion.div className={`container ${classes.heroContent}`} style={{ opacity: heroOpacity }}>
           <motion.div className={classes.techBadge} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
-            Global Export Excellence
+            BSFL Protein Manufacturing
           </motion.div>
 
           <motion.h1 initial={{ y: 30, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}>
-            Sourcing India&apos;s best for <span>global growth</span>
+            Better nutrition starts with <span>smarter protein</span>
           </motion.h1>
 
           <motion.p initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.9, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}>
-            A trusted multi-sector export partner delivering premium agricultural products, sustainable feed ingredients, and quality industrial goods from India to markets worldwide.
+            InsectaTech India develops high-quality BSFL-based ingredients for modern animal nutrition, sustainable feed formulation, and circular production processes.
           </motion.p>
 
           <motion.div className={classes.ctaRow} initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.9, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}>
@@ -92,7 +86,7 @@ const Home = () => {
         <div className={`container ${classes.valueWrap}`}>
           <div className={classes.sectionIntro}>
             <span className={classes.kicker}>What Sets Us Apart</span>
-            <h2>Built for dependable global trade</h2>
+            <h2>Precision manufacturing for high-performance nutrition</h2>
           </div>
 
           <div className={classes.valueGrid}>
@@ -126,10 +120,10 @@ const Home = () => {
 
           <div className={classes.aboutCopy}>
             <span className={classes.kicker}>01 — About Us</span>
-            <h2>Built on trust, driven by quality</h2>
-            <p>InsectaTech Exports is a Hyderabad-based multi-sector export house connecting India&apos;s rich agricultural and industrial resources with markets around the world.</p>
-            <p>From premium agri commodities and animal feed ingredients to sustainable bio-energy inputs and industrial solutions, we help partners source reliably, move efficiently, and grow with confidence.</p>
-            <p>Registered with IEC, FSSAI, and APEDA, we bring compliance, consistency, and commercial clarity to every shipment.</p>
+            <h2>Built around BSFL innovation and responsible processing</h2>
+            <p>InsectaTech India is focused on premium black soldier fly larvae-based manufacturing for modern feed and nutrition applications.</p>
+            <p>Our work centers on protein-rich ingredients, circular bioconversion, and reliable quality systems designed to support animal nutrition, sustainable sourcing, and performance-focused formulation.</p>
+            <p>From raw material handling to finished protein products, we believe in disciplined manufacturing, transparent process control, and long-term value creation.</p>
             <Link to="/about-us" className={classes.inlineLink}>Discover Our Story</Link>
           </div>
         </div>
@@ -139,8 +133,8 @@ const Home = () => {
         <div className={`container ${classes.ctaWrap}`}>
           <div>
             <span className={classes.kicker}>Ready to Partner?</span>
-            <h2>Let&apos;s build a stronger supply chain together.</h2>
-            <p>Whether you need premium agri products, sustainable feed inputs, or dependable industrial sourcing, we&apos;re ready to support your next order with quality and consistency.</p>
+            <h2>Let&apos;s build better nutrition together.</h2>
+            <p>Whether you need BSFL protein ingredients, feed-ready nutrition solutions, or manufacturing support for high-performance formulations, we&apos;re ready to support your next production requirement.</p>
           </div>
           <div className={classes.ctaActions}>
             <Link to="/contact-us" className={classes.primaryCta}>Get in Touch</Link>

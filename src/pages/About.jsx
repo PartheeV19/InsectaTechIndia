@@ -5,18 +5,18 @@ import classes from './About.module.css';
 const timeline = [
   {
     year: '2024',
-    title: 'Foundation and strategic direction',
-    text: 'InsectaTech set its focus on sustainable agri and bio-based exports, building the foundation for a multi-sector export model rooted in innovation and compliance.'
+    title: 'Foundation in BSFL innovation',
+    text: 'InsectaTech began building its focus around black soldier fly larvae as a premium protein and nutrition platform for modern feed applications.'
   },
   {
     year: '2025',
-    title: 'Expansion into feed and fertilizer markets',
-    text: 'We scaled from core insect-based operations into wider product categories, strengthening supply partnerships and export readiness across agriculture and industrial inputs.'
+    title: 'Expansion of production capabilities',
+    text: 'We strengthened our processing focus across protein ingredients, feed-ready outputs, and value-added nutritional product lines.'
   },
   {
     year: '2026',
-    title: 'Global export growth and export excellence',
-    text: 'Our operations continue to evolve toward broader international reach, quality assurance, and strategic market access for premium Indian-origin goods.'
+    title: 'Manufacturing for quality and consistency',
+    text: 'Our operations continue to evolve around disciplined production, traceability, and sustainable performance for ingredient buyers and formulation partners.'
   }
 ];
 
@@ -30,7 +30,7 @@ const About = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            Exporting the best of India to a changing world.
+            Manufacturing smarter protein for a more sustainable future.
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }}
@@ -38,7 +38,7 @@ const About = () => {
             transition={{ delay: 0.2, duration: 0.8 }}
             className={classes.subtitle}
           >
-            InsectaTech connects reliable sourcing, quality assurance, and international trade expertise across high-growth sectors.
+            InsectaTech develops BSFL-based nutrition inputs with a focus on quality, consistency, and circular production for feed and agri-focused industries.
           </motion.p>
         </div>
       </header>
@@ -54,7 +54,7 @@ const About = () => {
             >
               <h2 className={classes.accentTitle}>Our Vision</h2>
               <p>
-                To become a dependable export partner for global buyers seeking quality, consistency, and value from India&apos;s most promising sectors.
+                To become a trusted BSFL protein manufacturing company delivering dependable quality, sustainable value, and performance-driven nutrition inputs for modern industries.
               </p>
             </motion.div>
             
@@ -67,7 +67,7 @@ const About = () => {
             >
               <h2 className={classes.accentTitle}>Our Mission</h2>
               <p>
-                To connect Indian producers with international markets through responsible sourcing, quality assurance, and export-ready execution across agriculture, feed, bio-based products, and industrial supply.
+                To build high-quality BSFL protein and agri-value solutions through disciplined manufacturing, responsible bioconversion, and process control for feed, nutrition, and sustainable growth.
               </p>
             </motion.div>
           </div>

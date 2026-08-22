@@ -14,7 +14,7 @@ const Contact = () => {
         >
           <h1>Let's work together.</h1>
           <p className={classes.subtitle}>
-            Ready to integrate sustainable insect-based solutions into your business? Reach out to our team today.
+            Ready to discuss BSFL protein manufacturing, feed ingredients, or custom nutrition requirements? Reach out to our team today.
           </p>
 
           <div className={classes.details}>
@@ -24,7 +24,7 @@ const Contact = () => {
             </div>
             <div className={classes.detailItem}>
               <h3>Email</h3>
-              <a href="mailto:filler@godaddy.com">filler@godaddy.com</a>
+              <a href="mailto:info@insectatechindia.com">info@insectatechindia.com</a>
             </div>
           </div>
         </motion.div>

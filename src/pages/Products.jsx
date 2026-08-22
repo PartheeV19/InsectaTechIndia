@@ -7,19 +7,19 @@ const productsList = [
   {
     id: 'live-larvae',
     name: 'Live Larvae',
-    desc: 'Vibrant, nutrient-dense live black soldier fly larvae optimized for immediate feed impact. Perfect for poultry, reptiles, and active fisheries.',
+    desc: 'High-quality BSFL reared for feed and biological applications that require nutrient density, consistent growth performance, and reliable processing quality.',
     tag: 'Premium Feed'
   },
   {
     id: 'dry-larvae',
     name: 'Dry Larvae',
-    desc: 'Dehydrated golden larvae offering an exceptional shelf-life while preserving the maximum protein and lipid profiles for versatile dietary integration.',
+    desc: 'Processed for reliable shelf stability and nutritional consistency, making it suitable for feed formulation and ingredient management across demanding production environments.',
     tag: 'Extended Shelf Life'
   },
   {
     id: 'protein-meal',
     name: 'Protein Meal',
-    desc: 'A highly digestible, hypoallergenic insect protein powder. An elite sustainable substitute for traditional fishmeal or soy formulations.',
+    desc: 'A premium BSFL protein ingredient designed to support efficient animal nutrition programs with strong digestibility and sustainable performance advantages.',
     tag: 'Core Ingredient'
   },
   {
@@ -60,7 +60,7 @@ const Products = () => {
             transition={{ delay: 0.2, duration: 0.8 }}
             className={classes.subtitle}
           >
-            A high-performance portfolio of sustainable feed and agronomy solutions derived entirely from our zero-waste bioconversion process.
+            A manufacturing-focused BSFL portfolio built for modern animal nutrition, sustainable feed ingredients, and high-value circular production applications.
           </motion.p>
         </div>
       </header>
@@ -83,8 +83,8 @@ const Products = () => {
                 </div>
                 <div className={classes.cardBottom}>
                   <p>{product.desc}</p>
-                  <Link to={`/products/${product.id}`} className={classes.detailsBtn}>
-                    Explore Specs
+                  <Link to="/contact-us" className={classes.detailsBtn}>
+                    Request Details
                   </Link>
                 </div>
               </motion.div>

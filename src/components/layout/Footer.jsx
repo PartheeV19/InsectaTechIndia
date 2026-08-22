@@ -15,7 +15,7 @@ const Footer = () => {
             />
           </Link>
           <p className={classes.mission}>
-            Transforming organic waste into premium, eco-friendly insect-based proteins and resilient agri-inputs for a cleaner circular economy.
+            Producing high-value BSFL protein ingredients and sustainable nutrition inputs through disciplined manufacturing and circular bioprocessing.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ const Footer = () => {
 
         <div className={classes.contactCol}>
           <h3>Contact</h3>
-          <p>Email: info@insectatechexports.com</p>
+          <p>Email: info@insectatechindia.com</p>
           <p>Phone: +91 73966 00114</p>
           <div className={classes.cookieNotice}>
             <p className={classes.microCopy}>This website uses cookies.</p>
